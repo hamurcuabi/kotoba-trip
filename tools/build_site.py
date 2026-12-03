@@ -6,7 +6,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "site"
 EPISODES = [
     {"n": 1, "slug": "ep1-airport-to-hotel", "title": "Tokyo Day 1: Airport to Hotel", "jp": "空港からホテルへ",
-     "src": "/home/claude/tokyo-pilot/script/script.json", "video": "https://youtube.com/@KotobaTrip",
+     "src": "/home/claude/tokyo-pilot/script/script.json", "video": "https://www.youtube.com/watch?v=Qy9nGIXRfOo",
      "blurb": "Mia lands at Narita and makes it all the way to her hotel in Shinjuku."},
     {"n": 2, "slug": "ep2-konbini", "title": "Konbini: Breakfast Like a Local", "jp": "コンビニ",
      "src": "/home/claude/kotoba-ep2/script/script.json", "video": "https://youtube.com/@KotobaTrip",

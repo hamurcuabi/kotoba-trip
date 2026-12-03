@@ -2,7 +2,7 @@
 
 > Mia lands at Narita and makes it all the way to her hotel in Shinjuku.
 
-▶ Watch the episode: https://youtube.com/@KotobaTrip
+▶ Watch the episode: https://www.youtube.com/watch?v=Qy9nGIXRfOo
 
 ## Phrases at a glance
 
