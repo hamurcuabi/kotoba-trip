@@ -7,10 +7,10 @@ OUT = ROOT / "site"
 EPISODES = [
     {"n": 1, "slug": "ep1-airport-to-hotel", "title": "Tokyo Day 1: Airport to Hotel", "jp": "空港からホテルへ",
      "src": "/home/claude/tokyo-pilot/script/script.json", "video": "https://www.youtube.com/watch?v=Qy9nGIXRfOo",
-     "blurb": "Mia lands at Narita and makes it all the way to her hotel in Shinjuku."},
+     "blurb": "Mia lands at Narita and makes it all the way to her hotel in Shinjuku.", "published": True},
     {"n": 2, "slug": "ep2-konbini", "title": "Konbini: Breakfast Like a Local", "jp": "コンビニ",
      "src": "/home/claude/kotoba-ep2/script/script.json", "video": "https://youtube.com/@KotobaTrip",
-     "blurb": "Mia's first convenience store run: what staff will ask you, and how to answer."},
+     "blurb": "Mia's first convenience store run: what staff will ask you, and how to answer.", "published": False},
 ]
 e = html.escape
 
@@ -107,7 +107,7 @@ def to_html(ep, lessons, extras):
 OUT.mkdir(exist_ok=True); (ROOT / "notes").mkdir(exist_ok=True)
 (OUT / "style.css").write_text(CSS)
 items = []
-for ep in EPISODES:
+for ep in [x for x in EPISODES if x.get("published")]:
     d = json.loads(Path(ep["src"]).read_text())
     lessons, extras = collect(d)
     (ROOT / "notes" / f"{ep['slug']}.md").write_text(to_md(ep, lessons, extras))
